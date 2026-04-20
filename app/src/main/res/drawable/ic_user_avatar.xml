@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Background Circle (Green) -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+    <!-- Face/Head (Skin tone) -->
+    <path
+        android:fillColor="#E0AC69"
+        android:pathData="M100,50c-25,0 -45,20 -45,45s20,45 45,45s45,-20 45,-45s-20,-45 -45,-45z" />
+    <!-- Hair (Dark grey) -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M100,50c-25,0 -45,20 -45,45c0,5 1,10 3,14c5,-10 15,-18 27,-22c5,-2 10,-3 15,-3s10,1 15,3c12,4 22,12 27,22c2,-4 3,-9 3,-14c0,-25 -20,-45 -45,-45z" />
+    <!-- Shirt/Suit (Dark blue/grey) -->
+    <path
+        android:fillColor="#454D55"
+        android:pathData="M100,140c-25,0 -47,10 -63,26c15,15 35,24 58,24s43,-9 58,-24c-16,-16 -38,-26 -53,-26z" />
+    <!-- Undershirt (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,140l-15,20h30z" />
+</vector>

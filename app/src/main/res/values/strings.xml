@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Please sign in to continue</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="verify_button">Verify</string>
+    <string name="verified">Verified</string>
+    <string name="made_by">Made by Neha Agarwal</string>
+    <string name="background_image_desc">Background</string>
+    <string name="user_avatar_desc">User Avatar</string>
+</resources>
